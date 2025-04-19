@@ -1,5 +1,3 @@
-# Team
-
 ## Project management
 Repository contributing was setup with roles, conventional committing, pull request templates and etc. These provide organised work on the project. 
 
