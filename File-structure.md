@@ -1,5 +1,3 @@
-# File structure
-
 ## Repository
 
 The repository includes commit linting with `husky` and requires several npm packages that are located in package.json. Github actions and PR templates are set up in `.github` folder. Documentation is located in `docs` folder. Application folder is named `Flightwise`.
