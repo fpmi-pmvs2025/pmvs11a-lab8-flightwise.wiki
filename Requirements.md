@@ -1,5 +1,3 @@
-# Requirements
-
 ## Functional requirements
 
 | Function                          | Behaviour                                                  |
