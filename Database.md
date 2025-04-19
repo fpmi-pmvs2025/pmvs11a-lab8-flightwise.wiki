@@ -1,5 +1,3 @@
-# Database schema
-
 ### Entities
 - **Airplanes** (model, capacity)
 - **Airports** (unique code, name, city and country)
