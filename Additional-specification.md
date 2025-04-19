@@ -1,5 +1,3 @@
-# Additional specification
-
 ## Constraints
 - The application must be compatible with Android 15 or later.
 - The application must use SQLite as the database for storing user and flights data.
